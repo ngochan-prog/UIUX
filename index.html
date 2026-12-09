@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chọn đề – Bài thi UI/UX Khoa CNTT</title><link rel="stylesheet" href="css/style.css"></head><body>
+<header class="top"><div class="wrap"><img src="images/common/logo-cdn.png" alt="Logo"><div><b>Cao đẳng Nghề TP. Hồ Chí Minh</b><span>Khoa Công nghệ Thông tin · Bài thi thiết kế giao diện UI/UX</span></div></div></header>
+<nav class="tabs"><div class="wrap"><a href="index.html" class="on">Trang chủ</a><a href="de1.html" class="">Đề 1</a><a href="de2.html" class="">Đề 2</a><a href="de3.html" class="">Đề 3</a></div></nav>
+<main><div class="wrap"><h1>Chọn đề thi của bạn</h1><p class="lead">Chọn đúng đề được giao để xem giao diện mẫu và tải bộ hình dùng cho bài làm.</p>
+<div class="grid3"><a class="card choice" href="de1.html"><img src="images/thumbs/de1-mau-giao-dien.jpg" alt="Giao diện Đề 1" loading="lazy"><div><span class="badge">Đề 1</span><h3>Trang chủ Khoa CNTT – bố cục ngang, banner lớn</h3><p>Xem giao diện mẫu và tải bộ hình.</p><span class="btn">Vào Đề 1 →</span></div></a><a class="card choice" href="de2.html"><img src="images/thumbs/de2-mau-giao-dien.jpg" alt="Giao diện Đề 2" loading="lazy"><div><span class="badge">Đề 2</span><h3>Trang chủ Khoa CNTT – bố cục 2 cột, có sidebar tra cứu</h3><p>Xem giao diện mẫu và tải bộ hình.</p><span class="btn">Vào Đề 2 →</span></div></a><a class="card choice" href="de3.html"><img src="images/thumbs/de3-mau-giao-dien.jpg" alt="Giao diện Đề 3" loading="lazy"><div><span class="badge">Đề 3</span><h3>Cổng thông tin Khoa CNTT – menu dọc bên trái (sidebar)</h3><p>Xem giao diện mẫu và tải bộ hình.</p><span class="btn">Vào Đề 3 →</span></div></a></div>
+<div class="alert"><b>Lưu ý:</b> chỉ tải và sử dụng bộ hình của đề mình được giao. Bài làm phải tự thiết kế trên Figma, không dùng ảnh chụp giao diện mẫu làm bài.</div></div></main>
+<footer>© Khoa CNTT – Trường Cao đẳng Nghề TP.HCM</footer>
+<div id="lb" onclick="this.classList.remove('open')"><img alt=""></div>
+<script>
+document.querySelectorAll('[data-zoom]').forEach(function(i){i.addEventListener('click',function(){var l=document.getElementById('lb');l.querySelector('img').src=i.src;l.classList.add('open')})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')document.getElementById('lb').classList.remove('open')});
+</script></body></html>
